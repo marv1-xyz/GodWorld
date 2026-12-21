@@ -1,0 +1,132 @@
+[
+    {
+        "id": "pine_wood",
+        "name": "Сосна",
+        "type": "wood",
+        "hp": 4,
+        "chance": 30,
+        "req_tier": 0,
+        "color": [
+            165,
+            115,
+            65
+        ]
+    },
+    {
+        "id": "oak_wood",
+        "name": "Дуб",
+        "type": "wood",
+        "hp": 7,
+        "chance": 20,
+        "req_tier": 0,
+        "color": [
+            110,
+            68,
+            32
+        ]
+    },
+    {
+        "id": "red_wood",
+        "name": "Красное дерево",
+        "type": "wood",
+        "hp": 12,
+        "chance": 10,
+        "req_tier": 0,
+        "color": [
+            155,
+            45,
+            45
+        ]
+    },
+    {
+        "id": "limestone",
+        "name": "Известняк",
+        "type": "stone",
+        "hp": 8,
+        "chance": 20,
+        "req_tier": 1,
+        "color": [
+            185,
+            185,
+            175
+        ]
+    },
+    {
+        "id": "granite",
+        "name": "Гранит",
+        "type": "stone",
+        "hp": 14,
+        "chance": 14,
+        "req_tier": 1,
+        "color": [
+            130,
+            125,
+            135
+        ]
+    },
+    {
+        "id": "basalt",
+        "name": "Базальт",
+        "type": "stone",
+        "hp": 20,
+        "chance": 8,
+        "req_tier": 1,
+        "color": [
+            65,
+            68,
+            78
+        ]
+    },
+    {
+        "id": "coal_ore",
+        "name": "Уголь",
+        "type": "ore",
+        "hp": 12,
+        "chance": 10,
+        "req_tier": 1,
+        "color": [
+            40,
+            42,
+            48
+        ]
+    },
+    {
+        "id": "tin_ore",
+        "name": "Олово",
+        "type": "ore",
+        "hp": 18,
+        "chance": 8,
+        "req_tier": 2,
+        "color": [
+            175,
+            195,
+            205
+        ]
+    },
+    {
+        "id": "iron_ore",
+        "name": "Железо",
+        "type": "ore",
+        "hp": 24,
+        "chance": 6,
+        "req_tier": 2,
+        "color": [
+            215,
+            155,
+            120
+        ]
+    },
+    {
+        "id": "gold_ore",
+        "name": "Золото",
+        "type": "ore",
+        "hp": 36,
+        "chance": 4,
+        "req_tier": 3,
+        "color": [
+            245,
+            205,
+            55
+        ]
+    }
+]

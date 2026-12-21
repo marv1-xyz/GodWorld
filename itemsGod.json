@@ -1,0 +1,291 @@
+{
+    "crafted_items": [
+        {
+            "id": "wood_plank",
+            "name": "Доски",
+            "type": "plank",
+            "color": [
+                195,
+                145,
+                85
+            ]
+        },
+        {
+            "id": "stone_brick",
+            "name": "Тёсаный камень",
+            "type": "brick",
+            "color": [
+                150,
+                155,
+                165
+            ]
+        },
+        {
+            "id": "tin_ingot",
+            "name": "Оловянный слиток",
+            "type": "ingot",
+            "color": [
+                185,
+                205,
+                215
+            ]
+        },
+        {
+            "id": "iron_ingot",
+            "name": "Железный слиток",
+            "type": "ingot",
+            "color": [
+                220,
+                225,
+                235
+            ]
+        },
+        {
+            "id": "gold_ingot",
+            "name": "Золотой слиток",
+            "type": "ingot",
+            "color": [
+                250,
+                215,
+                60
+            ]
+        },
+        {
+            "id": "tin_ring",
+            "name": "Оловянное кольцо",
+            "type": "accessory",
+            "color": [
+                185,
+                205,
+                215
+            ],
+            "desc": "+2 Кирка | -1 Топор",
+            "mods": {
+                "pickaxe": 2,
+                "axe": -1,
+                "sword": 0
+            }
+        },
+        {
+            "id": "iron_amulet",
+            "name": "Железный амулет",
+            "type": "accessory",
+            "color": [
+                220,
+                225,
+                235
+            ],
+            "desc": "+3 Топор | -1 Кирка",
+            "mods": {
+                "pickaxe": -1,
+                "axe": 3,
+                "sword": 0
+            }
+        },
+        {
+            "id": "gold_signet",
+            "name": "Золотая печатка",
+            "type": "accessory",
+            "color": [
+                250,
+                215,
+                60
+            ],
+            "desc": "+5 Меч | -2 Кирка, -2 Топор",
+            "mods": {
+                "pickaxe": -2,
+                "axe": -2,
+                "sword": 5
+            }
+        }
+    ],
+    "smelt_recipes": [
+        {
+            "ore_id": "tin_ore",
+            "ingot_id": "tin_ingot",
+            "time": 2.5
+        },
+        {
+            "ore_id": "iron_ore",
+            "ingot_id": "iron_ingot",
+            "time": 3.5
+        },
+        {
+            "ore_id": "gold_ore",
+            "ingot_id": "gold_ingot",
+            "time": 4.5
+        }
+    ],
+    "craft_recipes": {
+        "pickaxe": [
+            {
+                "id": "wood_pickaxe",
+                "name": "Деревянная кирка",
+                "tier": 1,
+                "power": 2,
+                "cost": {
+                    "any_wood": 4
+                }
+            },
+            {
+                "id": "stone_pickaxe",
+                "name": "Каменная кирка",
+                "tier": 2,
+                "power": 4,
+                "cost": {
+                    "wood_plank": 2,
+                    "any_stone": 5
+                }
+            },
+            {
+                "id": "iron_pickaxe",
+                "name": "Железная кирка",
+                "tier": 3,
+                "power": 7,
+                "cost": {
+                    "wood_plank": 2,
+                    "iron_ingot": 3,
+                    "tin_ingot": 1
+                }
+            },
+            {
+                "id": "gold_pickaxe",
+                "name": "Золотая кирка",
+                "tier": 4,
+                "power": 12,
+                "cost": {
+                    "wood_plank": 3,
+                    "gold_ingot": 3
+                }
+            }
+        ],
+        "axe": [
+            {
+                "id": "wood_axe",
+                "name": "Деревянный топор",
+                "tier": 1,
+                "power": 3,
+                "cost": {
+                    "any_wood": 3
+                }
+            },
+            {
+                "id": "stone_axe",
+                "name": "Каменный топор",
+                "tier": 2,
+                "power": 6,
+                "cost": {
+                    "wood_plank": 2,
+                    "any_stone": 4
+                }
+            },
+            {
+                "id": "iron_axe",
+                "name": "Железный топор",
+                "tier": 3,
+                "power": 10,
+                "cost": {
+                    "wood_plank": 2,
+                    "iron_ingot": 2,
+                    "tin_ingot": 1
+                }
+            },
+            {
+                "id": "gold_axe",
+                "name": "Золотой топор",
+                "tier": 4,
+                "power": 16,
+                "cost": {
+                    "wood_plank": 3,
+                    "gold_ingot": 2
+                }
+            }
+        ],
+        "sword": [
+            {
+                "id": "wood_sword",
+                "name": "Деревянный меч",
+                "tier": 1,
+                "power": 3,
+                "cost": {
+                    "any_wood": 3,
+                    "wood_plank": 1
+                }
+            },
+            {
+                "id": "stone_sword",
+                "name": "Каменный меч",
+                "tier": 2,
+                "power": 7,
+                "cost": {
+                    "wood_plank": 1,
+                    "stone_brick": 3
+                }
+            },
+            {
+                "id": "iron_sword",
+                "name": "Железный меч",
+                "tier": 3,
+                "power": 14,
+                "cost": {
+                    "wood_plank": 1,
+                    "iron_ingot": 3
+                }
+            },
+            {
+                "id": "gold_sword",
+                "name": "Золотой меч",
+                "tier": 4,
+                "power": 24,
+                "cost": {
+                    "wood_plank": 2,
+                    "gold_ingot": 3
+                }
+            }
+        ],
+        "mat": [
+            {
+                "result_id": "wood_plank",
+                "amount": 2,
+                "desc": "Из 1 любого бревна -> 2 доски",
+                "cost": {
+                    "any_wood": 1
+                }
+            },
+            {
+                "result_id": "stone_brick",
+                "amount": 2,
+                "desc": "Из 2 любого камня -> 2 блока",
+                "cost": {
+                    "any_stone": 2
+                }
+            }
+        ],
+        "acc": [
+            {
+                "result_id": "tin_ring",
+                "amount": 1,
+                "desc": "+2 Кирка, -1 Топор (Оловянный слиток: 2)",
+                "cost": {
+                    "tin_ingot": 2
+                }
+            },
+            {
+                "result_id": "iron_amulet",
+                "amount": 1,
+                "desc": "+3 Топор, -1 Кирка (Железный слиток: 2)",
+                "cost": {
+                    "iron_ingot": 2
+                }
+            },
+            {
+                "result_id": "gold_signet",
+                "amount": 1,
+                "desc": "+5 Меч, -2 Кирка/Топор (Золотой слиток: 2)",
+                "cost": {
+                    "gold_ingot": 2
+                }
+            }
+        ]
+    }
+}
